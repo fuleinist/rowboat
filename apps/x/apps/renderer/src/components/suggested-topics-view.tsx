@@ -23,6 +23,7 @@ const CATEGORY_COLORS: Record<string, string> = {
   Meetings: 'bg-violet-500/10 text-violet-600 dark:text-violet-400',
   Projects: 'bg-blue-500/10 text-blue-600 dark:text-blue-400',
   People: 'bg-emerald-500/10 text-emerald-600 dark:text-emerald-400',
+  Organizations: 'bg-cyan-500/10 text-cyan-600 dark:text-cyan-400',
   Topics: 'bg-amber-500/10 text-amber-600 dark:text-amber-400',
 }
 
