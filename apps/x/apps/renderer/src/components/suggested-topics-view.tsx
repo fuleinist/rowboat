@@ -67,7 +67,7 @@ function TopicCard({ topic, onExplore }: TopicCardProps) {
 }
 
 interface SuggestedTopicsViewProps {
-  onExploreTopic: (title: string, description: string) => void
+  onExploreTopic: (topic: SuggestedTopicBlock) => void
 }
 
 export function SuggestedTopicsView({ onExploreTopic }: SuggestedTopicsViewProps) {
@@ -98,7 +98,7 @@ export function SuggestedTopicsView({ onExploreTopic }: SuggestedTopicsViewProps
 
   const handleExplore = useCallback(
     (topic: SuggestedTopicBlock) => {
-      onExploreTopic(topic.title, topic.description)
+      onExploreTopic(topic)
     },
     [onExploreTopic],
   )
@@ -132,7 +132,7 @@ export function SuggestedTopicsView({ onExploreTopic }: SuggestedTopicsViewProps
           <h2 className="text-base font-semibold text-foreground">Suggested Topics</h2>
         </div>
         <p className="mt-1 text-xs text-muted-foreground">
-          Topics surfaced from your knowledge graph. Explore them to create new notes.
+          Suggested notes surfaced from your knowledge graph. Explore one to start a tracking note.
         </p>
       </div>
       <div className="flex-1 overflow-y-auto p-6">
